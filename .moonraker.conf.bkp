@@ -115,3 +115,9 @@ managed_services = klipper
 info_tags = 
 	desc=Beacon Surface Scanner
 
+[update_manager helixscreen]
+type = web
+channel = stable
+repo = prestonbrown/helixscreen
+path = /home/F0erster/helixscreen
+
