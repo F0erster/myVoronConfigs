@@ -1,0 +1,63 @@
+{
+  "types": [
+    {
+      "name": "PLA",
+      "category": "Standard",
+      "nozzle_min": 190,
+      "nozzle_max": 220,
+      "bed": 60,
+      "chamber": 0,
+      "dry_temp": 45,
+      "dry_time": 240,
+      "density": 1.24,
+      "compat_group": "PLA",
+      "preheat_macro": "PREHEAT_PLA",
+      "macro_handles_heating": true
+    },
+    {
+      "name": "PETG",
+      "category": "Standard",
+      "nozzle_min": 230,
+      "nozzle_max": 260,
+      "bed": 80,
+      "chamber": 0,
+      "dry_temp": 55,
+      "dry_time": 360,
+      "density": 1.27,
+      "compat_group": "PETG",
+      "preheat_macro": "PREHEAT_PETG",
+      "macro_handles_heating": true
+    },
+    {
+      "name": "ABS",
+      "category": "Engineering",
+      "nozzle_min": 240,
+      "nozzle_max": 270,
+      "bed": 100,
+      "chamber": 50,
+      "dry_temp": 60,
+      "dry_time": 240,
+      "density": 1.04,
+      "compat_group": "ABS_ASA",
+      "preheat_macro": "PREHEAT_ASA",
+      "macro_handles_heating": true
+    },
+    {
+      "name": "ASA",
+      "category": "Engineering",
+      "nozzle_min": 240,
+      "nozzle_max": 270,
+      "bed": 100,
+      "chamber": 50,
+      "dry_temp": 60,
+      "dry_time": 240,
+      "density": 1.07,
+      "compat_group": "ABS_ASA",
+      "note": "UV-resistant ABS alternative",
+      "preheat_macro": "PREHEAT_ASA",
+      "macro_handles_heating": true
+    }
+  ],
+  "filaments": [],
+  "orca_type_map": {}
+}
