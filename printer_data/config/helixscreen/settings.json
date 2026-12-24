@@ -270,7 +270,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"DECKEL_PLA_6h22m.gcode\",\"job_id\":\"0003A7\",\"object_height\":11.12,\"start_time\":1798028163.26384}",
+        "last_occupied": "{\"filename\":\"DECKEL_PLA_3h11m.gcode\",\"job_id\":\"0003A8\",\"object_height\":11.12,\"start_time\":1798125231.3367722}",
         "outlines": "{\"filename\":\"DECKEL_PLA_6h22m.gcode\",\"objects\":[[[48.0,155.5],[248.0,155.5],[248.0,280.5],[48.0,280.5]],[[48.0,15.5],[248.0,15.5],[248.0,140.5],[48.0,140.5]]]}"
       },
       "chamber_heater": "none",
@@ -336,7 +336,7 @@
             "temperature_sensor Raspberry",
             "temperature_sensor Octopus"
           ],
-          "timestamp": "2026-12-23T21:34:09Z"
+          "timestamp": "2026-12-24T17:54:21Z"
         },
         "optional": []
       },
