@@ -117,19 +117,6 @@
         "window": 1
       },
       {
-        "heating": 10,
-        "phases": {
-          "BED_MESH": 56,
-          "PURGING": 3,
-          "QGL": 6
-        },
-        "skipped": [],
-        "temp_bucket": 2,
-        "timestamp": 1797575852,
-        "total": 111,
-        "window": 1
-      },
-      {
         "heating": 129,
         "phases": {
           "BED_MESH": 75,
@@ -265,14 +252,23 @@
         "timestamp": 1798135114,
         "total": 147,
         "window": 1
+      },
+      {
+        "heating": 32,
+        "phases": {},
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1798490087,
+        "total": 136,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"DECKEL_PLA_3h11m.gcode\",\"job_id\":\"0003A9\",\"object_height\":11.12,\"start_time\":1798134967.2552006}",
-        "outlines": "{\"filename\":\"DECKEL_PLA_3h11m.gcode\",\"objects\":[[[48.0,85.5],[248.0,85.5],[248.0,210.5],[48.0,210.5]]]}"
+        "last_occupied": "{\"filename\":\"LEHNE_LEFT_ASA_6h7m.gcode\",\"job_id\":\"0003AA\",\"object_height\":64.6,\"start_time\":1798489951.0400124}",
+        "outlines": "{\"filename\":\"LEHNE_LEFT_ASA_6h7m.gcode\",\"objects\":[[[36.5,14.5],[259.5,14.5],[259.5,281.5],[36.5,281.5]]]}"
       },
       "chamber_heater": "none",
       "chamber_sensor": "temperature_sensor ChamberMain",
@@ -388,20 +384,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 124.38166666736996
+            "used_h": 130.50861111178497
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 124.38166666736996
+            "used_h": 130.50861111178497
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 124.38166666736996
+            "used_h": 130.50861111178497
           }
         },
-        "total_h": 124.38166666736996
+        "total_h": 130.50861111178497
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -836,7 +832,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.3308146893978119
+        "heat_rate": 0.3876279294490814
       },
       "heater_bed": {
         "heat_rate": 3.282742738723755
